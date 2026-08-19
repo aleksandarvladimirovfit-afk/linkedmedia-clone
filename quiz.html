@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кандидатствай | Scale with Aleksandar</title>
+<meta name="description" content="Отговори на 6 бързи въпроса, за да разбереш дали си подходящ за работа със Системата FJS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo">Scale with <span>Aleksandar</span></a>
+    <a href="index.html" class="btn btn--ghost btn--sm">Обратно към сайта</a>
+  </div>
+</header>
+
+<main class="quiz">
+  <div class="container quiz__container">
+
+    <div class="quiz__progress">
+      <div class="quiz__progress-bar" id="progressBar"></div>
+    </div>
+    <div class="quiz__topbar">
+      <button type="button" class="quiz__back" id="globalBack" hidden>&larr; Назад</button>
+      <div class="quiz__step-label" id="stepLabel">Въпрос 1 от 6</div>
+    </div>
+
+    <!-- Q1 -->
+    <section class="quiz__card" data-step="1">
+      <h2>Какво описва най-добре бизнеса ти?</h2>
+      <div class="quiz__options">
+        <button type="button" class="quiz__option" data-field="businessType" data-value="E-commerce магазин">E-commerce магазин</button>
+        <button type="button" class="quiz__option" data-field="businessType" data-value="Услуги / консултации">Услуги / консултации</button>
+        <button type="button" class="quiz__option" data-field="businessType" data-value="Друго">Друго</button>
+      </div>
+    </section>
+
+    <!-- Q2 -->
+    <section class="quiz__card" data-step="2" hidden>
+      <h2>В коя ниша си?</h2>
+      <div class="quiz__options">
+        <button type="button" class="quiz__option" data-field="niche" data-value="Мода и аксесоари">Мода и аксесоари</button>
+        <button type="button" class="quiz__option" data-field="niche" data-value="Красота и уелнес">Красота и уелнес</button>
+        <button type="button" class="quiz__option" data-field="niche" data-value="Здраве и хранителни добавки">Здраве и хранителни добавки</button>
+        <button type="button" class="quiz__option" data-field="niche" data-value="Дом и живот">Дом и живот</button>
+        <button type="button" class="quiz__option" data-field="niche" data-value="Друго">Друго</button>
+      </div>
+    </section>
+
+    <!-- Q3 -->
+    <section class="quiz__card" data-step="3" hidden>
+      <h2>Какъв е текущият ти месечен приход?</h2>
+      <div class="quiz__options">
+        <button type="button" class="quiz__option" data-field="revenue" data-value="Под 2 500 €">Под 2 500 €</button>
+        <button type="button" class="quiz__option" data-field="revenue" data-value="2 500 – 7 500 €">2 500 – 7 500 €</button>
+        <button type="button" class="quiz__option" data-field="revenue" data-value="7 500 – 25 000 €">7 500 – 25 000 €</button>
+        <button type="button" class="quiz__option" data-field="revenue" data-value="Над 25 000 €">Над 25 000 €</button>
+      </div>
+    </section>
+
+    <!-- Q4 -->
+    <section class="quiz__card" data-step="4" hidden>
+      <h2>Колко харчиш месечно за реклама?</h2>
+      <div class="quiz__options">
+        <button type="button" class="quiz__option" data-field="adSpend" data-value="Под 500 €">Под 500 €</button>
+        <button type="button" class="quiz__option" data-field="adSpend" data-value="500 – 1 500 €">500 – 1 500 €</button>
+        <button type="button" class="quiz__option" data-field="adSpend" data-value="1 500 – 5 000 €">1 500 – 5 000 €</button>
+        <button type="button" class="quiz__option" data-field="adSpend" data-value="Над 5 000 €">Над 5 000 €</button>
+      </div>
+    </section>
+
+    <!-- Q5 -->
+    <section class="quiz__card" data-step="5" hidden>
+      <h2>Кое е най-голямото предизвикателство в момента?</h2>
+      <div class="quiz__options">
+        <button type="button" class="quiz__option" data-field="challenge" data-value="Непредвидими резултати от рекламите">Непредвидими резултати от рекламите</button>
+        <button type="button" class="quiz__option" data-field="challenge" data-value="Висока цена за придобиване на клиент">Висока цена за придобиване на клиент</button>
+        <button type="button" class="quiz__option" data-field="challenge" data-value="Нямам време да управлявам рекламите">Нямам време да управлявам рекламите</button>
+        <button type="button" class="quiz__option" data-field="challenge" data-value="Нямам ясна система / стратегия">Нямам ясна система / стратегия</button>
+      </div>
+    </section>
+
+    <!-- Q6 -->
+    <section class="quiz__card" data-step="6" hidden>
+      <h2>Ако си подходящ, кога искаш да започнем работа заедно?</h2>
+      <div class="quiz__options">
+        <button type="button" class="quiz__option" data-field="timeline" data-value="Веднага">Веднага</button>
+        <button type="button" class="quiz__option" data-field="timeline" data-value="До 2 седмици">До 2 седмици</button>
+        <button type="button" class="quiz__option" data-field="timeline" data-value="До месец">До месец</button>
+        <button type="button" class="quiz__option" data-field="timeline" data-value="Само проучвам">Само проучвам</button>
+      </div>
+    </section>
+
+    <!-- RESULT: QUALIFIED -->
+    <section class="quiz__card quiz__result" data-step="qualified" hidden>
+      <div class="quiz__result-icon quiz__result-icon--good">✓</div>
+      <h2>Изглежда си подходящ!</h2>
+      <p class="quiz__result-sub">На база отговорите ти има смисъл да поговорим. Избери удобен час за безплатна консултация по-долу.</p>
+      <div class="calendly-inline-widget" data-url="https://calendly.com/aleksandar-mediabuying" style="min-width:320px;height:700px;"></div>
+    </section>
+
+  </div>
+</main>
+
+<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script src="quiz.js"></script>
+</body>
+</html>
